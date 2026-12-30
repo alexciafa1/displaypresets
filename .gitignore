@@ -1,0 +1,21 @@
+# macOS and IDE metadata
+.DS_Store
+Icon?
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+.build/
+# Compiled / packaged artifacts
+build/
+build.noindex/
+dist/
+*.app/
+*.dmg
+*.zip
+*.xcarchive
+# Local display configuration and diagnostics (never commit these)
+presets.json
+display-recovery.json
+*.ips
+*.crash
+*.log
