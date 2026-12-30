@@ -6,6 +6,7 @@
 
 <p align="center">Your displays. Your layouts. One click.</p>
 <p align="center"><b>macOS · Apple silicon · v0.5.2 beta · MIT</b></p>
+<p align="center"><a href="https://github.com/alexciafa1/displaypresets/releases"><b>Download · GitHub Releases</b></a></p>
 
 Display Presets is a small, native macOS menu bar utility for switching between multiple-display setups. Save the arrangement, primary display and which monitors should be active, then recall a setup without repeatedly opening System Settings.
 
@@ -39,7 +40,7 @@ Display Presets is a beta. Keep at least one usable physical screen active. Befo
 
 ## Install
 
-A compiled Apple silicon beta may be attached to the repository's **Releases** tab. Extract the ZIP and move the application to Applications. This beta is ad-hoc signed, **not notarized**. If macOS blocks a downloaded binary, build from the source instead. The app does not need Accessibility, Screen Recording, administrator access or any network service for its core functionality.
+Download the compiled Apple silicon beta from [GitHub Releases](https://github.com/alexciafa1/displaypresets/releases). Extract the ZIP and move the application to Applications. No build is required. This beta is ad-hoc signed, **not notarized**. If macOS blocks a downloaded binary, build from the source instead. The app does not need Accessibility, Screen Recording, administrator access or any network service for its core functionality.
 
 ### Build from source
 
